@@ -23,3 +23,10 @@ Buka file `index.html` menggunakan browser.
 Faiz Rizqullah Fakhrurrazi
 
 Mahasiswa D3 Rekayasa Perangkat Lunak.
+
+
+## Screenshot Website
+
+### Halaman Utama
+![Tampilan Website](screenshots/website-biodata.png)
+
