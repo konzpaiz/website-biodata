@@ -28,5 +28,5 @@ Mahasiswa D3 Rekayasa Perangkat Lunak.
 ## Screenshot Website
 
 ### Halaman Utama
-![Tampilan Website](screenshots/website-biodata.png)
+(screenshots/website-biodata.png)
 
